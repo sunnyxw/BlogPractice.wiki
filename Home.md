@@ -9,6 +9,8 @@ This project is created to learn Angular and MEAN stack.
 - [x] Reactive sign-in form.
 - [x] PopUp sign-in form.
 - [x] GreyOut submit button in popUp sign-in form, until all fields are valid.
+- [x] Generated mock postList json file, and imported in postList component.
+- [x] Display postList on main page.
 
 ## 2. Problem To-be-solved:
-- [ ] Display blog posts on main page.
+- [ ] add writePost Component
