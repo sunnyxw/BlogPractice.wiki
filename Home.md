@@ -13,7 +13,7 @@ This project is created to learn Angular and MEAN stack.
 - [x] Display postList on main page.
 - [x] Menu-sideNav, and User-sideNav added. 
 
-## 2. Plan Next:
+## 3. Plan Next:
 - [ ] add backend and database for sign-in component.
 - [ ] add writePost Component
 
