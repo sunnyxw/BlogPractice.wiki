@@ -13,10 +13,10 @@ This project is created to learn Angular and MEAN stack.
 - [x] Display postList on main page.
 - [x] Menu-sideNav, and User-sideNav added. 
 
-## 3. Plan Next:
+## 2. Plan Next:
 - [ ] add backend and database for sign-in component.
 - [ ] add writePost Component
 
-## 2. Problems To-be-solved:
+## 3. Problems To-be-solved:
 - [ ] toolbar and sidenav can't fix position when scrolling.
 - [ ] not sure how to use Service instead of eventEmitter to make menu-sideNav work.
