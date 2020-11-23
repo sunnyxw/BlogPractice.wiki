@@ -17,5 +17,6 @@ This project is created to learn Angular and MEAN stack.
 - [ ] add backend and database for sign-in component.
 - [ ] add writePost Component
 
-## 2. Bugs To-be-solved:
+## 2. Problems To-be-solved:
 - [ ] toolbar and sidenav can't fix position when scrolling.
+- [ ] not sure how to use Service instead of eventEmitter to make menu-sideNav work.
