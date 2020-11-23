@@ -11,6 +11,8 @@ This project is created to learn Angular and MEAN stack.
 - [x] GreyOut submit button in popUp sign-in form, until all fields are valid.
 - [x] Generated mock postList json file, and imported in postList component.
 - [x] Display postList on main page.
+- [x] Menu-sideNav, and User-sideNav added. 
 
 ## 2. Problem To-be-solved:
 - [ ] add writePost Component
+- [ ] toolbar and sidenav can't fix position when scrolling.
