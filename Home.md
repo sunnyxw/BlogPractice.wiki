@@ -6,24 +6,25 @@ This project is created to learn Angular and MEAN stack.
 
 ## 1. Progress Now:
 - [x] Learned development process with git and gitKraken.
-- [x] component-<>: Reactive sign-in form.
-- [x] component-TS: PopUp sign-in form.
-- [x] component-<>: GreyOut submit button in popUp sign-in form, until all fields are valid.
-- [x] mockData: Generated mock postList json file, and imported in postList component.
-- [x] component: Display postList on main page.
-- [x] component: Menu-sideNav, and User-sideNav added. 
-- [x] component: write-new-post, and my-posts added.
-- [x] service: add updateMyPost service to add, delete and get my-posts.
-- [x] component: add router for home, writeNewPost, and myPosts.
-- [x] backend: add Express Node.js backend.
-- [x] database: add mongoDB, and installed mongoose.
-- [x] backend: add methods to add, delete, and get my-posts.
-- [x] service: optimized deletePost, and resolved the race condition for addPost and getPosts when adding a new post.
+- [x] **component**-<>: Reactive sign-in form.
+- [x] **component**-TS: PopUp sign-in form.
+- [x] **component**-<>: GreyOut submit button in popUp sign-in form, until all fields are valid.
+- [x] **mockData**: Generated mock postList json file, and imported in postList component.
+- [x] **component**: Display postList on main page.
+- [x] **component**: Menu-sideNav, and User-sideNav added. 
+- [x] **component**: write-new-post, and my-posts added.
+- [x] **service**: add updateMyPost service to add, delete and get my-posts.
+- [x] **component**: add router for home, writeNewPost, and myPosts.
+- [x] **backend**: add Express Node.js backend.
+- [x] **database**: add mongoDB, and installed mongoose.
+- [x] **backend**: add methods to add, delete, and get my-posts.
+- [x] **service**: optimized deletePost, and resolved the race condition for addPost and getPosts when adding a new post.
 
 
 ## 2. Plan Next:
 - [ ] service and backend: add method for edit my-posts.
 - [ ] add authentication for sign-in component.
+- [ ] backend error handling.
 
 ## 3. Problems To-be-solved:
 - [ ] toolbar and sidenav can't fix position when scrolling.
