@@ -18,11 +18,11 @@ This project is created to learn Angular and MEAN stack.
 - [x] **backend**: add Express Node.js backend.
 - [x] **database**: add mongoDB, and installed mongoose.
 - [x] **backend**: add methods to add, delete, and get my-posts.
-- [x] **service**: optimized deletePost, and resolved the race condition for addPost and getPosts when adding a new post.
+- [x] **service**: optimized deletePost.
+- [x] **service** and **backend**: add editPost method.
 
 
 ## 2. Plan Next:
-- [ ] service and backend: add method for edit my-posts.
 - [ ] add authentication for sign-in component.
 - [ ] backend error handling.
 
@@ -30,3 +30,4 @@ This project is created to learn Angular and MEAN stack.
 - [ ] toolbar and sidenav can't fix position when scrolling.
 - [ ] not sure how to use Service instead of eventEmitter to make menu-sideNav work.
 - [ ] how to avoid calling getMyPosts() every time my-posts component is initiated.
+- [ ] resolve the race condition for addPost and getPosts when adding a new post.
