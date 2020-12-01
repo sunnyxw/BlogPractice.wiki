@@ -28,6 +28,6 @@ This project is created to learn Angular and MEAN stack.
 
 ## 3. Problems To-be-solved:
 - [ ] toolbar and sidenav can't fix position when scrolling.
-- [ ] not sure how to use Service instead of eventEmitter to make menu-sideNav work.
+- [ ] how to use "service" instead of "eventEmitter" to make menu-sideNav work.
 - [ ] how to avoid calling getMyPosts() every time my-posts component is initiated.
 - [ ] resolve the race condition for addPost and getPosts when adding a new post.
