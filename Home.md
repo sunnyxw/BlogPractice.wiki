@@ -20,6 +20,8 @@ This project is created to learn Angular and MEAN stack.
 - [x] **backend**: add methods to add, delete, and get my-posts.
 - [x] **service**: optimized deletePost.
 - [x] **service** and **backend**: add editPost method.
+- [x] **service** and **backend**: fix editPost refresh bug
+- [x] **service**: resolve the race condition for addPostApi and getPostsApi when add/edit a post.
 
 
 ## 2. Plan Next:
@@ -30,4 +32,3 @@ This project is created to learn Angular and MEAN stack.
 - [ ] toolbar and sidenav can't fix position when scrolling.
 - [ ] how to use "service" instead of "eventEmitter" to make menu-sideNav work.
 - [ ] how to avoid calling getMyPosts() every time my-posts component is initiated.
-- [ ] resolve the race condition for addPost and getPosts when adding a new post.
