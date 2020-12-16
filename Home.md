@@ -22,13 +22,13 @@ This project is created to learn Angular and MEAN stack.
 - [x] **service** and **backend**: add editPost method.
 - [x] **service** and **backend**: fix editPost refresh bug
 - [x] **service**: resolve the race condition for addPostApi and getPostsApi when add/edit a post.
+- [x] full-stack: add authentication for sign-in/sign-up component, authguard, and timeout.
 
 
 ## 2. Plan Next:
-- [ ] add authentication for sign-in component.
+- [ ] add authorization.
 - [ ] backend error handling.
 
 ## 3. Problems To-be-solved:
-- [ ] toolbar and sidenav can't fix position when scrolling.
 - [ ] how to use "service" instead of "eventEmitter" to make menu-sideNav work.
 - [ ] how to avoid calling getMyPosts() every time my-posts component is initiated.
