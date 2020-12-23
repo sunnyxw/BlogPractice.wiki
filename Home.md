@@ -23,10 +23,10 @@ This project is created to learn Angular and MEAN stack.
 - [x] **service** and **backend**: fix editPost refresh bug
 - [x] **service**: resolve the race condition for addPostApi and getPostsApi when add/edit a post.
 - [x] full-stack: add authentication for sign-in/sign-up component, authguard, and timeout.
+- [x] add authorization.
 
 
 ## 2. Plan Next:
-- [ ] add authorization.
 - [ ] backend error handling.
 
 ## 3. Problems To-be-solved:
